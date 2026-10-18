@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">SuperHero</string>
+    <string name="hero1">Nick the Night and Day</string>
+    <string name="description1">El Héroe de Jetpack</string>
+    <string name="hero2">Protector de la Realidad</string>
+    <string name="description2">Entiende la Verdad Absoluta</string>
+    <string name="hero3">Andre el Grande</string>
+    <string name="description3">Imita la luz y la noche para camuflarse</string>
+    <string name="hero4">Benjamin el Valiente</string>
+    <string name="description4">Aprovecha el potencial de Canary para desarrollarte con valentía.</string>
+    <string name="hero5">Maru el Macnifico</string>
+    <string name="description5">Se desliza sin esfuerzo para salvar el día</string>
+    <string name="hero6">Yasmine la Dinámica</string>
+    <string name="description6">Capacidad de transformarse en cualquier forma y energizarse.</string>
+</resources>
